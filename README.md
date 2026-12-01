@@ -18,6 +18,38 @@ The interface is primarily in French and Arabic. It is built with React and Vite
 - Protected member profile route
 - Responsive navigation and page layouts
 
+## Screenshots
+
+### Home and Main Sections
+
+| Home page | FAQ |
+|---|---|
+| ![Home page](docs/screenshots/01-home.png) | ![FAQ page](docs/screenshots/02-faq.png) |
+
+| Services | Social loan |
+|---|---|
+| ![Services page](docs/screenshots/03-services.png) | ![Social loan page](docs/screenshots/04-loans.png) |
+
+### Benefits and Cooperative Services
+
+| Seniority calculator | Educational partnerships |
+|---|---|
+| ![Seniority calculator](docs/screenshots/05-seniority-calculator.png) | ![Educational partnerships](docs/screenshots/06-partnerships.png) |
+
+| Vehicle insurance | Restaurant benefits |
+|---|---|
+| ![Vehicle insurance](docs/screenshots/07-insurance.png) | ![Restaurant benefits](docs/screenshots/08-restaurants.png) |
+
+### Search, Member Area and Contact
+
+| Restaurant search and list | Member profile |
+|---|---|
+| ![Restaurant search](docs/screenshots/12-restaurants-search.png) | ![Member profile](docs/screenshots/10-member-profile.png) |
+
+| Restaurant cards | Contact page |
+|---|---|
+| ![Restaurant cards](docs/screenshots/09-restaurants-list.png) | ![Contact page](docs/screenshots/11-contact.png) |
+
 ## Tech Stack
 
 ### Frontend
@@ -44,6 +76,8 @@ The interface is primarily in French and Arabic. It is built with React and Vite
 ```text
 firstP/
 ├── public/                 # Public browser assets
+├── docs/
+│   └── screenshots/        # Organized project screenshots
 ├── server/
 │   ├── server.js           # Express API and MySQL connection
 │   ├── setupDB.js          # MySQL database/table setup script
