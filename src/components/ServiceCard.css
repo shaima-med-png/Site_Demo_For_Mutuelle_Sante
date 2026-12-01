@@ -1,0 +1,221 @@
+.service-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  padding: 1.5rem;
+  transition: all var(--transition-smooth);
+  cursor: pointer;
+}
+
+.service-card:hover {
+  border-color: rgba(2, 132, 199, 0.4);
+  box-shadow: var(--shadow-hover);
+}
+
+.service-card.is-expanded {
+  border-color: var(--color-primary);
+  background-color: #fafdfd;
+}
+
+.service-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.service-amount-tag {
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, #bae6fd 100%);
+  color: var(--color-primary-dark);
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-weight: 800;
+  font-size: 0.9rem;
+  direction: ltr;
+}
+
+.service-card-title {
+  font-size: 1.25rem;
+  color: var(--color-primary-deep);
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+}
+
+.service-card-desc {
+  font-size: 0.935rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+.service-provider-info {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.825rem;
+  color: var(--color-text-muted);
+  background-color: var(--color-surface-soft);
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1rem;
+}
+
+.service-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border-light);
+
+}
+
+.btn-expand {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: none;
+  border: none;
+  color: var(--color-primary-dark);
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.3rem 0;
+  transition: color var(--transition-fast);
+}
+
+.btn-expand:hover {
+  color: var(--color-primary-deep);
+}
+
+.service-link-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+}
+
+.service-link-btn:hover {
+  text-decoration: underline;
+}
+
+/* Collapsible Panel */
+.service-expanded-panel {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.expanded-subtitle {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-primary-deep);
+  margin-bottom: 0.5rem;
+}
+
+.rules-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.rule-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+}
+
+.rule-bracket {
+  color: var(--color-text-main);
+  font-weight: 600;
+}
+
+.rule-value {
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  direction: ltr;
+}
+
+.rule-value.ineligible {
+  color: var(--color-danger);
+}
+
+.rule-value.eligible {
+  color: var(--color-success);
+}
+
+.conditions-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+}
+
+.conditions-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--color-text-main);
+}
+
+.cond-icon {
+  color: var(--color-success);
+  flex-shrink: 0;
+}
+
+.official-note-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary-deep);
+  padding: 0.6rem 0.85rem;
+  border-radius: var(--radius-md);
+  font-size: 0.825rem;
+  border-right: 3px solid var(--color-primary);
+}
+
+.expanded-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.contact-phones {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.expanded-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: 0.3rem 0.6rem;
+  border-radius: var(--radius-sm);
+  direction: ltr;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.expanded-phone:hover {
+  background-color: var(--color-primary-light);
+}
