@@ -259,9 +259,9 @@ Inside `server/`:
 - Replace mock offer data with a database-backed API
 - Add automated tests and CI/CD
 
-## License
+## Future Perspectives
 
-This project has no license file yet. Add a license before using or distributing the project publicly.
+The project can evolve into a complete digital platform for cooperative members. Future perspectives include a database-backed administration area, secure authentication with password protection, online applications for grants and loans, personalized member dashboards, real-time notifications, and integration with a production REST API. The platform may also add mobile support and tools for managing partnerships and member services more efficiently.
 
 ## Author
 
